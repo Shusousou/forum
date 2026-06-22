@@ -1,0 +1,29 @@
+{
+  "name": "next-framework",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "next": "^16.2.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.1",
+    "@types/node": "25.6.0",
+    "@types/react": "19.2.14",
+    "autoprefixer": "^10.5.0",
+    "eslint": "^8.50.0",
+    "eslint-config-next": "^13.2.0",
+    "postcss": "^8.5.15",
+    "prettier": "^2.8.0",
+    "tailwindcss": "^4.3.1",
+    "typescript": "^5.1.6"
+  }
+}
